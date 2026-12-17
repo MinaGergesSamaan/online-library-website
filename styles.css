@@ -1,0 +1,1602 @@
+@import url('https://fonts.googleapis.com/css2?family=Forum&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #faf3dd;
+    font-family: "Forum", Arial, sans-serif;
+    line-height: 1.8;
+    color: #333;
+}
+
+/* Navigation */
+.container_navigate {
+    background-color: #faf3dd;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+}
+
+.centre {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.logo {
+    margin-right: auto;
+    height: 80px;
+}
+
+.navigate {
+    font-family: "Forum", cursive;
+    font-size: 20px;
+    font-weight: 500;
+    color: rgb(0, 0, 0);
+    background: transparent;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-left: 15px;
+    transition: all 0.3s;
+}
+
+.navigate:hover {
+    opacity: 0.8;
+    transform: translateY(-3px);
+}
+
+/* Hero Section */
+.hero {
+    height: 84vh;
+    background-image: url('Pic/background.jpeg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: -10px;
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    text-align: center;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px #00000080;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 2px #00000080;
+}
+
+.hero2 {
+    height: 84vh;
+    background-image: url('Pic/temple-of-books-6.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: -10px;
+}
+
+.hero2::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.hero2-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    text-align: center;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+.hero2 h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px #00000080;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero2 p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 2px #00000080;
+}
+
+/* Content Sections */
+.section {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 40px;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.section-title {
+    font-size: 2rem;
+    color: #094507;
+    margin-right: 20px;
+    text-transform: uppercase;
+}
+
+.divider {
+    flex-grow: 1;
+    height: 2px;
+    background: #094507;
+}
+
+.purpose-statement {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 40px;
+    line-height: 1.4;
+}
+/* Add these to your existing CSS */
+.section2 {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 40px;
+    text-align: center; /* Center all text content */
+}
+
+.section-header2 {
+    display: flex;
+    flex-direction: column; /* Stack title and divider vertically */
+    align-items: center; /* Center horizontally */
+    margin-bottom: 40px;
+}
+
+.section-title2 {
+    font-size: 20px;
+    color: #094507;
+    margin-right: 0; /* Remove right margin since we're centering */
+    margin-bottom: 20px; /* Add space between title and divider */
+    text-transform: uppercase;
+}
+
+.divider2 {
+    width: 100px; /* Control divider length */
+    height: 2px;
+    background-color: #094507; /* Match title color */
+}
+
+.purpose-statement2 {
+    max-width: 800px; /* Optimal reading width */
+    margin: 0 auto; /* Center the paragraph block */
+    font-size: 50px;
+    line-height: 1.6;
+    color: #333;
+    font-style: italic; /* Optional: gives a classic feel */
+}
+
+.branches {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.branch-card {
+    flex: 1;
+    min-width: 250px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px #21212180;
+    color: #212121;
+}
+
+.branch-card h3 {
+    color: #212112;
+    margin-bottom: 15px;
+}
+
+/* Content below hero */
+.main-content {
+    padding: 50px;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container_navigate {
+        padding: 15px 20px;
+    }
+    
+    .navigate {
+        padding: 8px 12px;
+        font-size: 16px;
+        margin-left: 8px;
+    }
+    
+    .hero {
+        height: 60vh;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero p {
+        font-size: 1.2rem;
+    }
+    
+    .section {
+        padding: 0 20px;
+    }
+    
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .purpose-statement {
+        font-size: 1.4rem;
+    }
+}
+
+/* @media (max-width: 480px) {
+    .container_navigate {
+        flex-direction: column;
+    }
+    
+    .centre {
+        flex-direction: column;
+    }
+    
+    .logo {
+        margin-bottom: 15px;
+        margin-right: 0;
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+} */
+
+/* CONTACT PAGE SPECIFIC STYLES */
+body.contact-page {
+    background-color: #094507; /* Dark green background */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.contact-page .content-box {
+    background-color: #faf3dd; /* Cream-colored box */
+    width: 95%;
+    max-width: 1400px;
+    min-height: 90vh;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 30px #00000033;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-page .nav-container {
+    background-color: #faf3dd;
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+    border-radius: 10px;
+}
+
+.contact-page .nav-buttons {
+    display: flex;
+    gap: 30px;
+}
+
+.contact-page .nav-btn {
+    font-size: 20px;
+    color: #212121;
+    background: transparent;
+    border: none;
+    padding: 10px 25px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.contact-page .nav-btn:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+
+.contact-page .contact-content {
+    display: flex;
+    flex: 1;
+    gap: 80px;
+    align-items: center;
+}
+
+.contact-page .contact-left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.contact-page .contact-right {
+    flex: 1;
+    padding-right: 50px;
+}
+
+.contact-page h1 {
+    font-size: 3.5rem;
+    color: #094507;
+    margin-bottom: 30px;
+    line-height: 1.2;
+}
+
+.contact-page p {
+    font-size: 1.8rem;
+    color: #212121;
+    font-weight: 500;
+}
+
+.contact-page .contact-logo {
+    max-width: 400px;
+    max-height: 400px;
+    width: auto;
+    height: auto;
+}
+/* Contact Page Styles */
+.contact-container2 {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 40px;
+    color: #333;
+}
+
+.contact-title2 {
+    font-size: 2.5rem;
+    text-align: center;
+    color: #094507;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.contact-intro2 {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    line-height: 1.6;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-columns2 {
+    display: flex;
+    gap: 60px;
+    margin-top: 40px;
+}
+
+.contact-info2, .contact-form2 {
+    flex: 1;
+}
+
+.contact-info2 h2 {
+    font-size: 1.3rem;
+    color: #094507;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.contact-info2 p {
+    font-style: normal;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.form-group2 {
+    margin-bottom: 25px;
+}
+
+.form-group2 label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #094507;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+.form-group2 input, 
+.form-group2 textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+    background-color: #f9f9f9;
+}
+
+.form-group2 textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.submit-btn2 {
+    background-color: #094507;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-family: "Forum", Arial, sans-serif;
+}
+
+.submit-btn2:hover {
+    background-color: #0c5a09;
+}
+
+/* Active navigation link */
+.nav-link2.active2 {
+    color: #c9a66b;
+    border-bottom: 2px solid #c9a66b;
+}
+/* Submission Message Styles */
+#submitMessage2 {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #c8e6c9;
+    border-radius: 4px;
+    text-align: center;
+    display: none; /* Hidden by default */
+}
+
+.hidden2 {
+    display: none !important;
+}
+
+.visible2 {
+    display: block !important;
+}
+
+/* Responsive styles for contact page */
+@media (max-width: 1024px) {
+    .contact-page .contact-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .contact-page .contact-right {
+        padding-right: 0;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-page .nav-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    
+    .contact-page h1 {
+        font-size: 2.5rem;
+    }
+    
+    .contact-page p {
+        font-size: 1.4rem;
+    }
+    
+    .contact-page .contact-logo {
+        max-width: 300px;
+    }
+}
+.review-section {
+    max-width: 900px;
+    margin: 80px auto;
+    background-color: white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transform: translateY(20px);
+    opacity: 0;
+    animation: fadeUp 0.8s forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.review-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.review-header h2 {
+    color: #094507;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+.review-header h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70%;
+    height: 3px;
+    background: #976b48;
+    border-radius: 2px;
+}
+
+.review-header p {
+    color: #555;
+    font-size: 1.2rem;
+}
+
+/* Star Rating */
+.star-rating {
+    margin: 30px 0;
+    text-align: center;
+}
+
+.star-rating p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.stars {
+    display: inline-flex;
+    gap: 15px;
+}
+
+.star {
+    font-size: 2.5rem;
+    color: #ddd;
+    cursor: pointer;
+    transition: color 0.3s, transform 0.2s;
+}
+
+.star:hover {
+    transform: scale(1.2);
+}
+
+.star.active {
+    color: #FFD700;
+}
+
+/* Review Text Area */
+.review-form {
+    margin-top: 40px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    color: #333;
+    font-weight: bold;
+}
+
+.form-group textarea {
+    width: 100%;
+    min-height: 200px;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-family: "Forum", Arial, sans-serif;
+    font-size: 1rem;
+    resize: vertical;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group textarea:focus {
+    outline: none;
+    border-color: #094507;
+    box-shadow: 0 0 8px rgba(9, 69, 7, 0.3);
+}
+
+/* Send Button */
+.send-button {
+    background-color: #976b48;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: "Forum", Arial, sans-serif;
+    transition: all 0.3s;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 4px 15px rgba(151, 107, 72, 0.4);
+}
+
+.send-button:hover {
+    background-color: #7d593d;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(151, 107, 72, 0.5);
+}
+
+.send-button:active {
+    transform: translateY(-1px);
+}
+
+/* Thank You Message */
+.thank-you {
+    text-align: center;
+    padding: 40px;
+    display: none;
+}
+
+.thank-you h3 {
+    color: #094507;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.thank-you p {
+    color: #555;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.check-icon {
+    font-size: 5rem;
+    color: #094507;
+    margin-bottom: 30px;
+    animation: scaleIn 0.5s ease;
+}
+
+@keyframes scaleIn {
+    from {
+        transform: scale(0);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+/* Recent Reviews Section */
+.recent-reviews {
+    margin-top: 60px;
+    transform: translateY(20px);
+    opacity: 0;
+    animation: fadeUp 0.8s forwards 0.3s;
+}
+
+.recent-reviews h3 {
+    color: #094507;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.review-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.review-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.review-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.review-card .card-stars {
+    color: #FFD700;
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+}
+
+.review-card .card-text {
+    font-style: italic;
+    margin-bottom: 15px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.review-card .card-author {
+    display: flex;
+    align-items: center;
+}
+
+.review-card .avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #094507;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.review-card .name {
+    font-weight: bold;
+    color: #333;
+}
+
+.review-card .date {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+.user-name {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.user-name .form-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 400px;
+}
+
+.user-name label {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.user-name input[type="text"] {
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fff;
+    font-family: "Forum", Arial, sans-serif;
+}
+
+.user-name input[type="text"]:focus {
+    outline: none;
+    border-color: #094507;
+    box-shadow: 0 0 8px rgba(9, 69, 7, 0.3);
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .review-section {
+        padding: 25px;
+        margin: 40px auto;
+    }
+    
+    .star {
+        font-size: 2rem;
+    }
+    
+    .review-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+footer {
+    background-color: #212121;
+    color: #faf3dd;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 1.5rem;
+    text-align: left;
+    padding: 0 15px;
+}
+
+.footer-section h3 {
+    margin-bottom: 1rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.footer-section h3:after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 2px;
+    background-color: #4CAF50;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-section a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: #4CAF50;
+}
+
+.copyright {
+    width: 100%;
+    padding-top: 1.5rem;
+    margin-top: 1.5rem;
+    border-top: 1px solid #444;
+    text-align: center;
+}
+
+/* Hamburger Menu Styles */
+.hamburger {
+    display: none;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 100;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background-color: #000;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    .hamburger {
+        display: block;
+    }
+    
+    .nav-buttons {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 70%;
+        height: 100vh;
+        background-color: #faf3dd;
+        display: flex; /* Ensure flex is active */
+        flex-direction: column; /* Stack items vertically */
+        justify-content: flex-start; /* Start from top */
+        align-items: center; /* Center horizontally */
+        transition: right 0.3s ease-in-out;
+        padding-top: 80px;
+        z-index: 99;
+        gap: 30px; /* Space between items */
+    }
+    
+    .nav-buttons .nav-btn {
+        width: 100%;
+        text-align: center;
+        padding: 15px 0;
+        border-top: 1px solid #ccc;
+        border-bottom: 1px solid #ccc;
+        font-size: 1.2rem;
+    }
+    
+    
+    .nav-buttons.active {
+        right: 0;
+    }
+    
+    .navigate {
+        margin: 15px 0;
+        font-size: 1.5rem;
+    }
+    
+    /* Hamburger animation when active */
+    .hamburger.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    
+    .hamburger.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .hamburger.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+}
+
+
+/* Filter section styles */
+.filters-container {
+    background-color: fffbee;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); */
+}
+
+.filters-title {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 1.5rem;
+}
+
+.filters-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.filter-group {
+    margin-bottom: 10px;
+}
+
+.filter-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #444;
+}
+
+.filter-group select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: white;
+    font-size: 0.9rem;
+    font-family: "Forum", Arial, sans-serif;
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 15px;
+    gap: 10px;
+}
+
+.filter-btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    font-family: "Forum", Arial, sans-serif;
+    transition: all 0.2s ease;
+}
+
+.apply-btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.apply-btn:hover {
+    background-color: #094507;
+}
+
+.reset-btn {
+    background-color: #f5f5f5;
+    color: #333;
+    border: 1px solid #ccc;
+}
+
+.reset-btn:hover {
+    background-color: #e0e0e0;
+}
+
+/* Book grid styles */
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.book-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px #212121;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.book-cover {
+    height: 300px;
+    background-color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.book-cover img {
+    width: auto;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.book-card:hover .book-cover img {
+    transform: scale(1.05);
+}
+
+.book-info {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.book-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.book-author {
+    color: #666;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.book-genre {
+    display: inline-block;
+    background-color: #e0f2e1;
+    color: #4CAF50;
+    font-size: 0.8rem;
+    padding: 3px 8px;
+    border-radius: 15px;
+    margin-bottom: 8px;
+}
+
+.book-release {
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 12px;
+}
+
+.book-description {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    position: relative;
+    flex-grow: 1;
+}
+
+.book-description.expanded {
+    -webkit-line-clamp: unset;
+    overflow: visible;
+}
+
+.read-more-btn {
+    background: none;
+    border: none;
+    color: #4CAF50;
+    cursor: pointer;
+    padding: 0;
+    font-size: 0.9rem;
+    margin-top: 5px;
+    margin-bottom: 25px;
+    text-align: center;
+    font-family: "Forum", Arial, sans-serif;
+    font-weight: bold;
+}
+
+.book-action {
+    display: flex;
+    justify-content: space-between;
+    margin-top: auto;
+}
+
+.book-btn {
+    padding: 8px 15px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    margin-right: 8px;
+    white-space: nowrap;
+}
+
+.book-btn:last-child {
+    margin-right: 0;
+}
+
+.book-btn:hover {
+    background-color: #094507;
+}
+
+.book-btn.outline {
+    background-color: transparent;
+    border: 1px solid #4CAF50;
+    color: #4CAF50;
+}
+
+.book-btn.outline:hover {
+    background-color: #f0f8f0;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+    .filters-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .books-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+    
+    .book-action {
+        flex-direction: row;
+        gap: 8px;
+    }
+    
+    .book-btn {
+        margin-right: 0;
+        margin-bottom: 0;
+    }
+}
+
+/* Page heading styles */
+.page-heading {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.page-heading h1 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.page-heading p {
+    color: #666;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Hidden book style */
+.book-card.hidden {
+    display: none;
+}
+
+/* Book Details Page Styling */
+.book-header2 {
+    background-color: #faf3dd;
+    text-align: center;
+    padding: 40px 20px;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #ccc;
+}
+
+.book-title2 {
+    font-size: 48px;
+    color: #094507;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.book-stuff2 {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.book-content2 {
+    max-width: 1000px;
+    margin: 0 auto 60px;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.book-cover2 {
+    flex: 1;
+    max-width: 300px;
+    text-align: center;
+}
+
+.book-cover2 img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.book-cover2 img:hover {
+    transform: scale(1.05);
+}
+
+.book-info2 {
+    flex: 2;
+    min-width: 280px;
+}
+
+.book-description2 {
+    line-height: 1.8;
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.download-btn2 {
+    display: inline-block;
+    background-color: #094507;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 6px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.download-btn2:hover {
+    background-color: #0c5a09;
+    transform: translateY(-2px);
+}
+
+.Back-btn2 {
+    display: inline-block;
+    background-color: #094507;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+    position: absolute;
+    left: 20px;
+    top: 20px;
+}
+
+.Back-btn2:hover {
+    background-color: #0c5a09;
+}
+
+/* Confirmation Message */
+.confirmation-message {
+    display: none;
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+    animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.error-message {
+    color: #ff4444;
+    font-size: 14px;
+    margin-top: 5px;
+    display: none;
+}
+/* Book Slideshow Styles */
+.book-slideshow {
+    position: relative;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.slideshow-container {
+    position: relative;
+    background: #f5f5dc;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.book-slide {
+    display: none;
+    padding: 30px;
+    animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0.4}
+    to {opacity: 1}
+}
+
+.slide-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.slide-text {
+    text-align: center;
+    width: 100%;
+}
+
+.slide-text h3 {
+    font-size: 2rem;
+    color: #094507;
+    margin-bottom: 5px;
+}
+
+.slide-text .author {
+    color: #666;
+    font-size: 1.2rem;
+    font-style: italic;
+}
+
+.slide-image-link {
+    display: block;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.slide-image {
+    width: 250px;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.5s;
+}
+
+.slide-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.slide-image:hover {
+    transform: scale(1.05);
+}
+
+.slide-image:hover img {
+    transform: scale(1.05);
+}
+
+/* Navigation arrows - add this to your CSS */
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    margin-top: -22px;
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+    transition: 0.3s;
+    user-select: none;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 10; /* Ensure arrows stay above content */
+}
+
+.prev {
+    left: 20px;
+    border-radius: 0 3px 3px 0;
+}
+
+.next {
+    right: 20px;
+    border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Dots navigation */
+.dots-container {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.dot {
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+    margin: 0 5px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.dot.active, .dot:hover {
+    background-color: #094507;
+}
+
+/* Popular Books Section - Clickable Version */
+.popular-books {
+    margin: 60px auto;
+    max-width: 1200px;
+}
+
+.popular-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    padding: 0 20px;
+}
+
+.popular-book {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.popular-book:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.popular-book-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    height: 100%;
+}
+
+.popular-book-cover {
+    height: 350px;
+    overflow: hidden;
+}
+
+.popular-book-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.popular-book:hover .popular-book-cover img {
+    transform: scale(1.05);
+}
+
+.popular-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.popular-info h4 {
+    font-size: 1.3rem;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.popular-info p {
+    color: #666;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.download-count {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    color: #094507;
+    font-weight: 500;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+    .slide-image {
+        width: 200px;
+        height: 280px;
+    }
+}

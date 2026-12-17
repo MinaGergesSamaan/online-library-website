@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Library - Menu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <div class="container_navigate">
+        <form class="centre">
+            <img src="Pic/logo.png" alt="Online Library Logo" class="logo">
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <div class="nav-buttons" id="navButtons">
+                <input type="button" value="Home" class="navigate" id="index">
+                <input type="button" value="Books" class="navigate" id="books">
+                <input type="button" value="Review" class="navigate" id="review">
+                <input type="button" value="About Us" class="navigate" id="about">
+                <input type="button" value="Contact Us" class="navigate" id="contact">
+            </div>
+
+        </form>
+    </div>
+
+    <!-- Hero Image Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Explore Our Collection</h1>
+            <p>Browse categories and discover books that suit your taste.</p>
+        </div>
+    </section>
+
+    <div class="main-content">
+        <div class="page-heading">
+            <h1>Book Collection</h1>
+            <p>Explore our vast collection of digital books. Use the filters below to find exactly what you're looking for.</p>
+        </div>
+        
+        <section class="filters-container">
+           
+            <div class="filters-grid">
+                <div class="filter-group">
+                    <label for="genre">Book Type</label>
+                    <select id="genre">
+                        <option value="">All Genres</option>
+                        <option value="fiction">Fiction</option>
+                        <option value="non-fiction">Non-Fiction</option>
+                        <option value="dystopian">Dystopian</option>
+                        <option value="romance">Romance</option>
+                        <option value="fantasy">Fantasy</option>
+                        <option value="biography">Biography</option>
+                        <option value="science-fiction">Science Fiction</option>
+                        <option value="mystery">Mystery</option>
+                        <option value="horror">Horror</option>
+                        <option value="self-help">Self-Help</option>
+                        <option value="classic">Classic</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="author">Author</label>
+                    <select id="author">
+                        <option value="">All Authors</option>
+                        <option value="george-orwell">George Orwell</option>
+                        <option value="jane-austen">Jane Austen</option>
+                        <option value="yuval-noah-harari">Yuval Noah Harari</option>
+                        <option value="paulo-coelho">Paulo Coelho</option>
+                        <option value="j-k-rowling">J.K. Rowling</option>
+                        <option value="agatha-christie">Agatha Christie</option>
+                        <option value="frank-herbert">Frank Herbert</option>
+                        <option value="michelle-obama">Michelle Obama</option>
+                        <option value="stephen-king">Stephen King</option>
+                        <option value="mark-manson">Mark Manson</option>
+                        <option value="james-clear">James Clear</option>
+                        <option value="f-scott-fitzgerald">F. Scott Fitzgerald</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="release-date">Release Date</label>
+                    <select id="release-date">
+                        <option value="">All Time</option>
+                        <option value="2023-2025">2023-2025</option>
+                        <option value="2020-2022">2020-2022</option>
+                        <option value="2015-2019">2015-2019</option>
+                        <option value="2010-2014">2010-2014</option>
+                        <option value="2000-2009">2000-2009</option>
+                        <option value="1990-1999">1990-1999</option>
+                        <option value="1980-1989">1980-1989</option>
+                        <option value="before-1980">Before 1980</option>
+                    </select>
+                </div>
+                
+               
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn reset-btn">Reset</button>
+                <button class="filter-btn apply-btn">Apply Filters</button>
+            </div>
+        </section>
+        
+        <section class="books-grid">
+            <!-- 1984 -->
+            <div class="book-card" data-genre="dystopian" data-author="george-orwell" data-year="1949" data-rating="5">
+                <div class="book-cover">
+                    <img src="Pic/1984.jpg" alt="1984 by George Orwell">
+                </div>
+                <div class="book-info">
+                    <h3 class="book-title">1984</h3>
+                    <p class="book-author">By George Orwell</p>
+                    <span class="book-genre">Dystopian</span>
+                    <p class="book-release">Published: 1949</p>
+                    <p class="book-description">393 Pages</p>
+
+                    <div class="book-action">
+                        <a href="https://www.planetebook.com/free-ebooks/1984.pdf" class="book-btn">Download</a>
+                        <a href="1984.html" class="book-btn outline">Details</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pride and Prejudice -->
+            <div class="book-card" data-genre="romance" data-author="jane-austen" data-year="1813" data-rating="4">
+                <div class="book-cover">
+                    <img src="Pic/Pride and Prejudice.jpg" alt="Pride and Prejudice by Jane Austen">
+                </div>
+                <div class="book-info">
+                    <h3 class="book-title">Pride and Prejudice</h3>
+                    <p class="book-author">By Jane Austen</p>
+                    <span class="book-genre">Romance</span>
+                    <p class="book-release">Published: 1813</p>
+                    <p class="book-description">538 Pages</p>
+
+                    <div class="book-action">
+                        <a href="https://giove.isti.cnr.it/demo/eread/Libri/joy/Pride.pdf" class="book-btn">Download</a>
+                        <a href="Pride and Prejudice.html" class="book-btn outline">Details</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- The Alchemist -->
+            <div class="book-card" data-genre="fiction" data-author="paulo-coelho" data-year="1988" data-rating="5">
+                <div class="book-cover">
+                    <img src="Pic/Alchemist.jpg" alt="The Alchemist by Paulo Coelho">
+                </div>
+                <div class="book-info">
+                    <h3 class="book-title">The Alchemist</h3>
+                    <p class="book-author">By Paulo Coelho</p>
+                    <span class="book-genre">Fiction</span>
+                    <p class="book-release">Published: 1988</p>
+                    <p class="book-description">158 Pages</p>
+
+                    <div class="book-action">
+                       <a href="https://ia601006.us.archive.org/13/items/OceanofPDF.comTheAlchemist/_OceanofPDF.com_The_Alchemist.pdf" class="book-btn">Download</a>
+                        <a href="The Alchemist.html" class="book-btn outline">Details</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Murder on the orient express-->
+            <div class="book-card" data-genre="mystery" data-author="agatha-christie" data-year="1934" data-rating="4">
+                <div class="book-cover">
+                    <img src="Pic/Murder.jpg" alt="Murder on the Orient Express by Agatha Christie">
+                </div>
+                <div class="book-info">
+                    <h3 class="book-title">Murder on the Orient Express</h3>
+                    <p class="book-author">By Agatha Christie</p>
+                    <span class="book-genre">Mystery</span>
+                    <p class="book-release">Published: 1934</p>
+                    <p class="book-description">137 Pages</p>
+
+                    <div class="book-action">
+                        <a href="https://detective.gumer.info/anto/christie_8_2.pdf" class="book-btn">Download</a>
+                        <a href="Murder on the Orient Express.html" class="book-btn outline">Details</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!--Dune -->
+            <div class="book-card" data-genre="science-fiction" data-author="frank-herbert" data-year="1965" data-rating="5">
+                <div class="book-cover">
+                    <img src="Pic/Dune.jpg" alt="Dune by Frank Herbert">
+                </div>
+                <div class="book-info">
+                    <h3 class="book-title">Dune</h3>
+                    <p class="book-author">By Frank Herbert</p>
+                    <span class="book-genre">Science Fiction</span>
+                    <p class="book-release">Published: 1965</p>
+                    <p class="book-description">343 Pages</p>
+
+                    <div class="book-action">
+                        <a href="https://i.4pcdn.org/tg/1439541465764.pdf" class="book-btn">Download</a>
+                        <a href="Dune.html" class="book-btn outline">Details</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Becoming -->
+            <div class="book-card" data-genre="biography" data-author="michelle-obama" data-year="2018" data-rating="4">
+                <div class="book-cover">
+                    <img src="Pic/Becoming.jpg" alt="Becoming by Michelle Obama">
+                </div>
+                <div class="book-info">
+                    <h3 class="book-title">Becoming</h3>
+                    <p class="book-author">By Michelle Obama</p>
+                    <span class="book-genre">Biography</span>
+                    <p class="book-release">Published: 2018</p>
+                    <p class="book-description">338 Pages</p>
+
+                    <div class="book-action">
+                        <a href="https://icrrd.com/public/media/15-05-2021-133541Becoming-Michelle-Obama.pdf" class="book-btn">Download</a>
+                        <a href="Becoming.html" class="book-btn outline">Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- The Shining -->
+            <div class="book-card" data-genre="horror" data-author="stephen-king" data-year="1977" data-rating="5">
+                <div class="book-cover">
+                    <img src="Pic/The Shining.jpg" alt="The Shining by Stephen King">
+                </div>
+                <div class="book-info">
+                    <h3 class="book-title">The Shining</h3>
+                    <p class="book-author">By Stephen King</p>
+                    <span class="book-genre">Horror</span>
+                    <p class="book-release">Published: 1977</p>
+                    <p class="book-description">342 Pages</p>
+
+                    <div class="book-action">
+                       <a href="https://englishprofi.com.ua/wp-content/uploads/Stephen-King-The-Shining.pdf" class="book-btn">Download</a>
+                        <a href="The Shining.html" class="book-btn outline">Details</a>
+                    </div>
+                </div>
+            </div>
+            
+
+            <!-- Atomic Habits -->
+            <div class="book-card" data-genre="self-help" data-author="james-clear" data-year="2018" data-rating="5">
+                <div class="book-cover">
+                    <img src="Pic/Atomic Habits.jpg" alt="Atomic Habits by James Clear">
+                </div>
+                <div class="book-info">
+                    <h3 class="book-title">Atomic Habits</h3>
+                    <p class="book-author">By James Clear</p>
+                    <span class="book-genre">Self-Help</span>
+                    <p class="book-release">Published: 2018</p>
+                    <p class="book-description">256 Pages</p>
+
+                    <div class="book-action">
+                        <a href="https://ia804500.us.archive.org/8/items/atomic-habits-pdfdrive/Atomic%20habits%20%28%20PDFDrive%20%29.pdf" class="book-btn">Download</a>
+                        <a href="Atomic Habits.html" class="book-btn outline">Details</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- The Gatsby -->
+            <div class="book-card" data-genre="classic" data-author="f-scott-fitzgerald" data-year="1925" data-rating="5">
+                <div class="book-cover">
+                    <img src="Pic/The Gatsby.jpg" alt="The Great Gatsby by F. Scott Fitzgerald">
+                </div>
+                <div class="book-info">
+                    <h3 class="book-title">The Great Gatsby</h3>
+                    <p class="book-author">By F. Scott Fitzgerald</p>
+                    <span class="book-genre">Classic</span>
+                    <p class="book-release">Published: 1925</p>
+                    <p class="book-description">193 Pages</p>
+
+                    <div class="book-action">
+                       <a href="https://www.planetebook.com/free-ebooks/the-great-gatsby.pdf" class="book-btn">Download</a>
+                        <a href="The Great Gatsby.html" class="book-btn outline">Details</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Dune Messiah-->
+            <div class="book-card" data-genre="science-fiction" data-author="frank-herbert" data-year="1969" data-rating="4">
+                <div class="book-cover">
+                    <img src="Pic/Dune Messiah.jpg" alt="Dune Messiah by Frank Herbert">
+                </div>
+                <div class="book-info">
+                    <h3 class="book-title">Dune Messiah</h3>
+                    <p class="book-author">By Frank Herbert</p>
+                    <span class="book-genre">Science Fiction</span>
+                    <p class="book-release">Published: 1969</p>
+                    <p class="book-description">230 Pages</p>
+
+                    <div class="book-action">
+                        <a href="https://dn720004.ca.archive.org/0/items/english-collections-1/Dune%20Messiah%20-%20Frank%20Herbert.pdf" class="book-btn">Download</a>
+                        <a href="Dune Messiah.html" class="book-btn outline">Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Harry Potter -->
+            <div class="book-card" data-genre="fantasy" data-author="j-k-rowling" data-year="1997" data-rating="5">
+                <div class="book-cover">
+                    <img src="Pic/Harry Potter.jpg" alt="Harry Potter and the Philosopher's Stone by J.K. Rowling">
+                </div>
+                <div class="book-info">
+                    <h3 class="book-title">Harry Potter and the Philosopher's Stone</h3>
+                    <p class="book-author">By J.K. Rowling</p>
+                    <span class="book-genre">Fantasy</span>
+                    <p class="book-release">Published: 1997</p>
+                    <p class="book-description">222 Pages</p>
+
+                    <div class="book-action">
+                        <a href="https://www.hasanboy.uz/wp-content/uploads/2018/04/Harry-Potter-and-the-Philosophers-Stone.pdf" class="book-btn">Download</a>
+                       <a href="Harry Potter.html" class="book-btn outline">Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sapiens  -->
+            <div class="book-card" data-genre="non-fiction" data-author="yuval-noah-harari" data-year="2011" data-rating="4">
+                <div class="book-cover">
+                    <img src="Pic/Sapiens.jpg" alt="Sapiens by Yuval Noah Harari">
+                </div>
+                <div class="book-info">
+                    <h3 class="book-title">Sapiens: A Brief History of Humankind</h3>
+                    <p class="book-author">By Yuval Noah Harari</p>
+                    <span class="book-genre">Non-Fiction</span>
+                    <p class="book-release">Published: 2011</p>
+                    <p class="book-description">303 Pages</p>
+
+                    <div class="book-action">
+                       <a href="https://staibabussalamsula.ac.id/wp-content/uploads/2023/11/yuval_noah_harari-sapiens_a_brief_histor.pdf" class="book-btn">Download</a>
+                        <a href="Sapiens.html" class="book-btn outline">Details</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>We provide free and easy access to a vast collection of digital books, driven by our mission to promote lifelong learning, inclusivity, and a love for reading.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>123 Street, Cairo</li>
+                    <li>Phone: (123) 456-7890</li>
+                    <li>Email: contact@example.com</li>
+                </ul>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Online Library. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+
+    <script src="script.js"></script>
+    <script src="menu.js"></script>
+</body>
+</html>

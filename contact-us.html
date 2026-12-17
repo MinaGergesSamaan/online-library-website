@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Online Library</title>
+    <link rel="stylesheet" href="styles.css">
+  
+</head>
+<body>
+    
+    <div class="content-box contact-page">
+        
+        <div class="container_navigate">
+            <form class="centre">
+                <img src="Pic/logo.png" alt="Online Library Logo" class="logo">
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+    
+                <div class="nav-buttons" id="navButtons">
+                    <input type="button" value="Home" class="navigate" id="index">
+                    <input type="button" value="Books" class="navigate" id="books">
+                    <input type="button" value="Review" class="navigate" id="review">
+                    <input type="button" value="About Us" class="navigate" id="about">
+                    <input type="button" value="Contact Us" class="navigate" id="contact">
+                </div>
+    
+            </form>
+        </div>
+
+        <div class="contact-container2">
+            <h1 class="contact-title2">CONTACT US</h1>
+            <p class="contact-intro2">Hello, Feel free to contact us anytime</p>
+            
+            <div class="contact-columns2">
+                <!-- Left Column - Contact Info -->
+                <div class="contact-info2">
+                    <h2>ELECTRONIC MAIL</h2>
+                    <p>support@example.com</p>
+                    
+                    <h2>PHONE SUPPORT</h2>
+                    <p>Hours: 9am - 5pm, Sunday - Wednesday<br>
+                    00000000000</p>
+                </div>
+                
+                
+                <div class="contact-form2">
+                    <form id="contactForm">
+                        <div class="form-group2">
+                            <label for="name">NAME</label>
+                            <input type="text" id="name" name="name" required>
+                            <div class="error-message" id="nameError">Please enter your name</div>
+                        </div>
+                        
+                        <div class="form-group2">
+                            <label for="email">EMAIL</label>
+                            <input type="email" id="email" name="email" required>
+                            <div class="error-message" id="emailError">Please enter a valid email</div>
+                        </div>
+                        
+                        <div class="form-group2">
+                            <label for="phone">PHONE NUMBER</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group2">
+                            <label for="message">MESSAGE</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <div class="error-message" id="messageError">Please enter your message</div>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn2">Send Message</button>
+                    </form>
+                    <div id="confirmationMessage" class="confirmation-message">
+                        Thank you! Your message has been sent. We'll contact you soon.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<script>
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+            
+            
+            document.querySelectorAll('.error-message').forEach(el => {
+                el.style.display = 'none';
+            });
+            
+            // Validate form
+            let isValid = true;
+            
+            if (name === '') {
+                document.getElementById('nameError').style.display = 'block';
+                isValid = false;
+            }
+            
+            if (email === '' || !email.includes('@')) {
+                document.getElementById('emailError').style.display = 'block';
+                isValid = false;
+            }
+            
+            if (message === '') {
+                document.getElementById('messageError').style.display = 'block';
+                isValid = false;
+            }
+            
+            if (!isValid) {
+                return;
+            }
+            
+           
+            
+            
+            const confirmation = document.getElementById('confirmationMessage');
+            confirmation.style.display = 'block';
+            
+            document.getElementById('contactForm').reset();
+            
+            
+            
+        });
+</script>
+    
+    
+    <script src="script.js"></script>
+</body>
+</html>

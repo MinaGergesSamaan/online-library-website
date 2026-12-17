@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Library</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <div class="container_navigate">
+        <form class="centre">
+            <img src="Pic/logo.png" alt="Online Library Logo" class="logo">
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <div class="nav-buttons" id="navButtons">
+                <input type="button" value="Home" class="navigate" id="index">
+                <input type="button" value="Books" class="navigate" id="books">
+                <input type="button" value="Review" class="navigate" id="review">
+                <input type="button" value="About Us" class="navigate" id="about">
+                <input type="button" value="Contact Us" class="navigate" id="contact">
+            </div>
+
+        </form>
+    </div>
+
+    <!-- Hero Image Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Share Your Experience</h1>
+            <p>Your feedback helps us grow—share your thoughts about your experience with our platform.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <section class="review-section">
+            <div class="review-header">
+                <h2>Share Your Experience</h2>
+                <p>We value your feedback! Let us know what you think about our platform.</p>
+            </div>
+            
+            <div class="star-rating">
+                <p>How would you rate your overall experience?</p>
+                <div class="stars">
+                    <i class="fas fa-star star" data-value="1"></i>
+                    <i class="fas fa-star star" data-value="2"></i>
+                    <i class="fas fa-star star" data-value="3"></i>
+                    <i class="fas fa-star star" data-value="4"></i>
+                    <i class="fas fa-star star" data-value="5"></i>
+                </div>
+            </div>
+            <div class="user-name">
+                <div class="form-group">
+                    <label for="name"> Name: </label>
+                    <input type="text" id="name" placeholder="Enter your name" >
+                </div>
+            </div>
+            
+            <div class="review-form">
+                <div class="form-group">
+                    <label for="review">Your Review:</label>
+                    <textarea id="review" placeholder="Tell us about your experience with our online library platform..."></textarea>
+                </div>
+                
+                <button class="send-button">Submit Review</button>
+            </div>
+            
+            <div class="thank-you">
+                <i class="fas fa-check-circle check-icon"></i>
+                <h3>Thank You!</h3>
+                <p>Your review has been submitted successfully. We appreciate your feedback!</p>
+            </div>
+        </section>
+        
+        <!-- Recent Reviews Section -->
+        <section class="recent-reviews">
+            <h3>What Our Users Say</h3>
+            <div class="review-cards">
+                <div class="review-card">
+                    <div class="card-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="card-text">"This platform has completely transformed how I access books. The interface is intuitive and the selection is fantastic!"</p>
+                    <div class="card-author">
+                        <div class="avatar">JD</div>
+                        <div>
+                            <div class="name">Jane Doe</div>
+                            <div class="date">April 25, 2025</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="card-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="card-text">"I really enjoyed using this platform. Reading has never been easier. Would love to see more books added in the future."</p>
+                    <div class="card-author">
+                        <div class="avatar">MS</div>
+                        <div>
+                            <div class="name">Michael Smith</div>
+                            <div class="date">January 25, 2025</div>
+                        </div>
+                    </div>
+                </div>
+                
+                
+                <div class="review-card">
+                    <div class="card-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <p class="card-text">"Great selection of books and very easy to navigate. Would love to see more audiobooks added to the collection."</p>
+                    <div class="card-author">
+                        <div class="avatar">JS</div>
+                        <div>
+                            <div class="name">John Smith</div>
+                            <div class="date">April 22, 2025</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="card-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="card-text">"The recommendation system is spot-on! I've discovered so many new authors thanks to this platform."</p>
+                    <div class="card-author">
+                        <div class="avatar">AT</div>
+                        <div>
+                            <div class="name">Alice Thompson</div>
+                            <div class="date">April 18, 2025</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>We provide free and easy access to a vast collection of digital books, driven by our mission to promote lifelong learning, inclusivity, and a love for reading.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>123 Street, Cairo</li>
+                    <li>Phone: (123) 456-7890</li>
+                    <li>Email: contact@example.com</li>
+                </ul>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Online Library. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+        const stars = document.querySelectorAll('.star');
+        let rating = 0;
+        
+        stars.forEach(star => {
+            star.addEventListener('click', function() {
+                rating = this.dataset.value;
+
+                stars.forEach(s => s.classList.remove('active'));
+    
+                stars.forEach(s => {
+                    if (s.dataset.value <= rating) {
+                        s.classList.add('active');
+                    }
+                });
+            });
+            
+            star.addEventListener('mouseover', function() {
+                const hoverValue = this.dataset.value;
+                
+                stars.forEach(s => {
+                    if (s.dataset.value <= hoverValue) {
+                        s.style.color = '#FFD700';
+                    }
+                });
+            });
+            
+            star.addEventListener('mouseout', function() {
+                stars.forEach(s => {
+                    if (!s.classList.contains('active')) {
+                        s.style.color = '#ddd';
+                    } else {
+                        s.style.color = '#FFD700';
+                    }
+                });
+            });
+        });
+        
+        // Form submission
+        const submitButton = document.querySelector('.send-button');
+        const reviewForm = document.querySelector('.review-form');
+        const thankYouMessage = document.querySelector('.thank-you');
+        
+        
+        submitButton.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            const reviewText = document.getElementById('review').value;
+            const usertext= document.getElementById('name').value
+            
+            
+            if (rating === 0 || reviewText.trim() === '' || usertext.trim() === '') {
+                alert('Fill in the form before submitting submitting.');
+                return;
+            }
+          
+            
+            reviewForm.style.display = 'none';
+            
+            thankYouMessage.style.display = 'block';
+        });
+    </script>
+</body>
+</html>
